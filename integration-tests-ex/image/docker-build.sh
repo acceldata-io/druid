@@ -40,7 +40,7 @@ cp -r docker/* $TARGET_DIR/docker
 cd $TARGET_DIR/docker
 
 # Grab the distribution if needed (skipped if no change.)
-DISTRIB_FILE=apache-druid-$DRUID_VERSION-bin.tar.gz
+DISTRIB_FILE=druid-$DRUID_VERSION-bin.tar.gz
 SOURCE_FILE=$PARENT_DIR/distribution/target/$DISTRIB_FILE
 if [[ ! -f $DISTRIB_FILE || $SOURCE_FILE -nt $DISTRIB_FILE ]]; then
 	cp $SOURCE_FILE .
