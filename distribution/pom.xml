@@ -274,7 +274,7 @@
                                     <goal>single</goal>
                                 </goals>
                                 <configuration>
-                                    <finalName>apache-druid-${project.parent.version}</finalName>
+                                    <finalName>druid-${project.parent.version}</finalName>
                                     <tarLongFileMode>posix</tarLongFileMode>
                                     <descriptors>
                                         <descriptor>src/assembly/assembly.xml</descriptor>
@@ -350,7 +350,7 @@
                                     <goal>single</goal>
                                 </goals>
                                 <configuration>
-                                    <finalName>apache-druid-${project.version}-src</finalName>
+                                    <finalName>druid-${project.version}-src</finalName>
                                     <tarLongFileMode>posix</tarLongFileMode>
                                     <descriptors>
                                         <descriptor>src/assembly/source-assembly.xml</descriptor>
@@ -561,7 +561,7 @@
                                     <goal>single</goal>
                                 </goals>
                                 <configuration>
-                                    <finalName>apache-druid-${project.version}-integration-test</finalName>
+                                    <finalName>druid-${project.version}-integration-test</finalName>
                                     <tarLongFileMode>posix</tarLongFileMode>
                                     <descriptors>
                                         <descriptor>src/assembly/integration-test-assembly.xml</descriptor>

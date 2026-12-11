@@ -29,12 +29,12 @@ mkdir -p $SHARED_DIR
 cp -R docker $SHARED_DIR/docker
 
 pushd ../
-rm -rf distribution/target/apache-druid-$DRUID_VERSION-integration-test-bin
+rm -rf distribution/target/druid-$DRUID_VERSION-integration-test-bin
 # using parallel build here may not yield significant speedups
 mvn -B -Pskip-static-checks,skip-tests -Dweb.console.skip=true install -Pintegration-test
-mv distribution/target/apache-druid-$DRUID_VERSION-integration-test-bin/bin $SHARED_DIR/docker/bin
-mv distribution/target/apache-druid-$DRUID_VERSION-integration-test-bin/lib $SHARED_DIR/docker/lib
-mv distribution/target/apache-druid-$DRUID_VERSION-integration-test-bin/extensions $SHARED_DIR/docker/extensions
+mv distribution/target/druid-$DRUID_VERSION-integration-test-bin/bin $SHARED_DIR/docker/bin
+mv distribution/target/druid-$DRUID_VERSION-integration-test-bin/lib $SHARED_DIR/docker/lib
+mv distribution/target/druid-$DRUID_VERSION-integration-test-bin/extensions $SHARED_DIR/docker/extensions
 popd
 
 # Make directoriess if they dont exist

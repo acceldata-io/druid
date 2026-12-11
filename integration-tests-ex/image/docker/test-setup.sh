@@ -58,20 +58,20 @@ chmod a+x /run-druid.sh
 # should be added in this step.
 cd /usr/local/
 
-tar -xzf apache-druid-${DRUID_VERSION}-bin.tar.gz
-rm apache-druid-${DRUID_VERSION}-bin.tar.gz
+tar -xzf druid-${DRUID_VERSION}-bin.tar.gz
+rm druid-${DRUID_VERSION}-bin.tar.gz
 
 ls -l /tmp/druid
 
 # Add extra libraries and extensions.
-mv /tmp/druid/lib/* apache-druid-${DRUID_VERSION}/lib
-mv /tmp/druid/extensions/* apache-druid-${DRUID_VERSION}/extensions
+mv /tmp/druid/lib/* druid-${DRUID_VERSION}/lib
+mv /tmp/druid/extensions/* druid-${DRUID_VERSION}/extensions
 
 # The whole shebang is owned by druid.
-chown -R druid:druid apache-druid-${DRUID_VERSION}
+chown -R druid:druid druid-${DRUID_VERSION}
 
 # Leave the versioned directory, create a symlink to $DRUID_HOME.
-ln -s apache-druid-${DRUID_VERSION} $DRUID_HOME
+ln -s druid-${DRUID_VERSION} $DRUID_HOME
 
 # Clean up time
 # Should be nothing to clean...
